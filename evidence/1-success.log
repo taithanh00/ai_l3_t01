@@ -1,0 +1,14 @@
+CLIENT: Claude Code 2.1.358 | model claude-sonnet-5-6 | MCP issues=connected
+
+USER: Tìm các issue P1 đang mở về đăng nhập.
+
+TOOL_USE toolu_014emsufTazUEwcrLQHsYLdq mcp__issues__search_issues {"query": "đăng nhập", "priority": "P1", "status": "open"}
+
+TOOL_RESULT toolu_014emsufTazUEwcrLQHsYLdq is_error=False {"total": 2, "returned": 2, "issues": [{"id": "ISS-0001", "title": "Đăng nhập Google trả lỗi 500", "status": "open", "priority": "P1", "assignee": "an"}, {"id": "ISS-0002", "title": "Không đăng nhập được sau khi đổi mật khẩu", "status": "open", "priority": "P1", "assignee": "binh"}]}
+
+MODEL: Có 2 issue P1 đang mở liên quan đến đăng nhập:
+
+| Mã | Tiêu đề | Người phụ trách |
+|---|---|---|
+| ISS-0001 | Đăng nhập Google trả lỗi 500 | an |
+| ISS-0002 | Không đăng nhập được sau khi đổi mật khẩu | binh |
